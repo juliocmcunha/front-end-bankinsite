@@ -1,0 +1,73 @@
+.container {
+  padding: 10px;
+}
+
+.titulo {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.itemTransacao {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  border-left: 5px solid #ccc; 
+}
+
+.itemEntrada {
+  border-left-color: #2e7d32;
+}
+
+.itemSaida {
+  border-left-color: #c62828;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tipo {
+  font-weight: bold;
+  color: #222;
+}
+
+.detalhes {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.horario {
+  font-size: 0.8rem;
+  color: #999;
+}
+
+.valor {
+  font-weight: bold;
+  font-size: 1.05rem;
+}
+
+.valorEntrada {
+  color: #2e7d32;
+}
+
+.valorSaida {
+  color: #c62828;
+}
+
+.vazio {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+}
